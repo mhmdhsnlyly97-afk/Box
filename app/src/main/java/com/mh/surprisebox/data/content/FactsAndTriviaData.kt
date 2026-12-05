@@ -1,0 +1,178 @@
+package com.mh.surprisebox.data.content
+
+import com.mh.surprisebox.domain.model.SurpriseCategory
+import com.mh.surprisebox.domain.model.SurpriseItem
+
+internal object FactsAndTriviaData {
+    val items: List<SurpriseItem> = listOf(
+        SurpriseItem(
+            id = "fact_01",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "يوم أطول من سنة",
+            content = "على كوكب الزهرة، تستغرق الدورة الكاملة للكوكب حول محوره وقتاً أطول من دورته حول الشمس.",
+            explanation = "يدور الزهرة ببطء شديد حول محوره (نحو 243 يوماً أرضياً)، بينما يكمل دورته حول الشمس في نحو 225 يوماً أرضياً.",
+        ),
+        SurpriseItem(
+            id = "fact_02",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "قلوب الأخطبوط الثلاثة",
+            content = "يمتلك الأخطبوط ثلاثة قلوب تعمل معاً لتوزيع الدم في جسمه.",
+            explanation = "يضخ قلبان الدم إلى الخياشيم لالتقاط الأكسجين، بينما يضخ القلب الثالث الدم إلى بقية أنحاء الجسم.",
+        ),
+        SurpriseItem(
+            id = "fact_03",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "رحلة ضوء الشمس",
+            content = "يستغرق ضوء الشمس نحو ثماني دقائق وعشرين ثانية ليصل إلى سطح الأرض.",
+            explanation = "رغم أن سرعة الضوء تقارب 300 ألف كيلومتر في الثانية، فإن المسافة المتوسطة بين الشمس والأرض تبلغ نحو 150 مليون كيلومتر.",
+        ),
+        SurpriseItem(
+            id = "fact_04",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "العسل وصلاحيته الطويلة",
+            content = "يتمتع العسل الطبيعي الصافي بقدرة عالية على الصمود لسنوات طويلة جداً دون أن يفسد إذا حُفظ مغلقاً بعيداً عن الرطوبة.",
+            explanation = "ترجع هذه الخاصية إلى انخفاض نسبة الماء فيه، وحموضته الطبيعية، ووجود مركبات تمنع نمو معظم البكتيريا.",
+        ),
+        SurpriseItem(
+            id = "fact_05",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "سرعة الصوت في الماء",
+            content = "ينتقل الصوت في الماء أسرع بنحو أربع مرات من انتقاله في الهواء.",
+            explanation = "لأن جزيئات الماء أكثر تقارباً من جزيئات الهواء، تنتقل الموجات الصوتية عبرها بكفاءة وسرعة أعلى.",
+        ),
+        SurpriseItem(
+            id = "fact_06",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "بصمات الكوالا",
+            content = "يمتلك حيوان الكوالا بصمات أصابع شديدة الشبه ببصمات الإنسان حتى تحت المجهر.",
+            explanation = "تساعد هذه البصمات والنتوءات الدقيقة الكوالا على الإمساك بأغصان وأوراق الأشجار بإحكام.",
+        ),
+        SurpriseItem(
+            id = "fact_07",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "النحلة والرياضيات",
+            content = "تبني نحلات العسل خلاياها على هيئة أشكال سداسية متراصة تستهلك أقل قدر ممكن من الشمع مقارنة بالمساحة المخزنة.",
+            explanation = "يُعد الشكل السداسي من أكفأ الأشكال الهندسية لتغطية سطح مستوٍ دون فراغات ضائعة.",
+        ),
+        SurpriseItem(
+            id = "fact_08",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "الجبل المغمور",
+            content = "يُعد بركان ماونا كيا في هاواي أطول جبل في العالم إذا قيس من قاعدته في قاع المحيط الهادئ حتى قمته.",
+            explanation = "يتجاوز ارتفاعه الإجمالي من القاعدة المغمورة أكثر من 10 كيلومترات، رغم أن قمته فوق سطح البحر أقل ارتفاعاً من إيفرست.",
+        ),
+        SurpriseItem(
+            id = "fact_09",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "لغة القمر الترابية",
+            content = "لا توجد رياح ولا غلاف جوي كثيف على سطح القمر، ولذلك تبقى آثار أقدام رواد الفضاء هناك لملايين السنين ما لم يصطدم بها نيزك.",
+        ),
+        SurpriseItem(
+            id = "fact_10",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "الزرافة وطول اللسان",
+            content = "يصل طول لسان الزرافة إلى نحو 45 سنتيمتراً، ولونه داكن يميل إلى الأرجواني المائل للسواد.",
+            explanation = "يُعتقد أن الصبغة الداكنة تساعد في حماية لسان الزرافة من أشعة الشمس أثناء تناولها أوراق الأشجار المرتفعة.",
+        ),
+        SurpriseItem(
+            id = "fact_11",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "أقدم جامعة مستمرة",
+            content = "تُعد جامعة القرويين في مدينة فاس المغربية، التي أسستها فاطمة الفهرية عام 859 ميلادية، أقدم مؤسسة تعليم عالٍ لا تزال تعمل حتى اليوم وفق اليونسكو وموسوعة غينيس.",
+        ),
+        SurpriseItem(
+            id = "fact_12",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "الموز نبات عشبي",
+            content = "من الناحية النباتية، شجرة الموز ليست شجرة خشبية حقيقية، بل هي أكبر نبات عشبي معمّر مزهر في العالم.",
+            explanation = "ما يبدو جذعاً في الموز هو في الحقيقة ساق كاذبة مكونة من أغلفة أوراق متراكبة بإحكام.",
+        ),
+        SurpriseItem(
+            id = "fact_13",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "أول مبرمجة في التاريخ",
+            content = "كتبت عالمة الرياضيات البريطانية آدا لوفليس في القرن التاسع عشر أول خوارزمية منشورة مخصصة لتشغيلها على آلة حاسبة ميكانيكية.",
+            explanation = "كانت الآلة هي «المحرك التحليلي» الذي صممه تشارلز بابيج، وتنبأت لوفليس بأن الحواسيب يمكنها معالجة الموسيقى والرموز وليس الأرقام فقط.",
+        ),
+        SurpriseItem(
+            id = "fact_14",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "نوم الدلافين النصفي",
+            content = "ينام الدولفين بنصف دماغ واحد في كل مرة بينما يظل النصف الآخر يقظاً.",
+            explanation = "تساعده هذه الآلية على مواصلة التنفس عند سطح الماء والانتباه للمحيط حوله أثناء الراحة.",
+        ),
+        SurpriseItem(
+            id = "fact_15",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "كتلة السحاب",
+            content = "تبدو السحب خفيفة كالقطن، لكن سحابة ركامية متوسطة الحجم قد تزن مئات الأطنان بسبب قطرات الماء المجتمعة فيها.",
+            explanation = "تبقى السحابة معلقة لأن هذه الكتلة موزعة على مليارات القطيرات المتناهية الصغر التي تدفعها التيارات الهوائية الصاعدة.",
+        ),
+        SurpriseItem(
+            id = "fact_16",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "أجنحة الطنان",
+            content = "طائر الطنّان هو الطائر الوحيد المعروف بقدرته على الطيران إلى الخلف بمرونة عالية.",
+            explanation = "تسمح له بنية مفصل جناحيه بالدوران على شكل رقم 8 في الهواء أثناء رشف الرحيق.",
+        ),
+        SurpriseItem(
+            id = "fact_17",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "سر الكلمة الإنجليزية Robot",
+            content = "دخلت كلمة «روبوت» (Robot) إلى اللغات العالمية عام 1920 عبر مسرحية للكاتب التشيكي كارل تشابيك.",
+            explanation = "تعود الكلمة في أصلها التشيكي إلى لفظ «Robota» الذي يعني العمل الشاق أو السخرة.",
+        ),
+        SurpriseItem(
+            id = "fact_18",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "رئة كوكب الأرض البحرية",
+            content = "تُنتج العوالق النباتية البحرية والطحالب الدقيقة في المحيطات ما لا يقل عن نصف الأكسجين الذي يُنتَج على كوكب الأرض.",
+        ),
+        SurpriseItem(
+            id = "fact_19",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "عيون النعامة",
+            content = "تُعد عين النعامة أكبر عين بين جميع الفقاريات البرية، ويصل قطرها إلى نحو 5 سنتيمترات.",
+        ),
+        SurpriseItem(
+            id = "fact_20",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "أصل الخوارزميات",
+            content = "يُشتق مصطلح «Algorithm» (خوارزمية) في علوم الحاسوب والرياضيات من اسم العالم المسلم محمد بن موسى الخوارزمي.",
+            explanation = "ساهمت كتبه في الجبر والحساب في نقل الأنظمة العددية والحلول المنهجية إلى العالم.",
+        ),
+        SurpriseItem(
+            id = "fact_21",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "تمدد برج إيفل صيفاً",
+            content = "يمكن أن يزداد ارتفاع برج إيفل في باريس بنحو 15 سنتيمتراً خلال أيام الصيف الحارة.",
+            explanation = "يعود السبب إلى التمدد الحراري للحديد المصنوع منه البرج عند ارتفاع درجات الحرارة.",
+        ),
+        SurpriseItem(
+            id = "fact_22",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "الألوان في الفضاء",
+            content = "تبدو السماء من على سطح المريخ تميل إلى اللون الوردي أو المائل للبني نهاراً، بينما يصبح غروب الشمس فيه مائلاً للزرقة.",
+            explanation = "يحدث ذلك بسبب تشتت الضوء في الغبار الدقيق المنتشر في الغلاف الجوي الرقيق للمريخ.",
+        ),
+        SurpriseItem(
+            id = "fact_23",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "طيران الفراشات وتذوقها",
+            content = "تستطيع الفراشات تذوق الطعام عبر مستقبلات حسية موجودة في أقدامها عند الوقوف على الأزهار والأوراق.",
+            explanation = "تساعدها هذه المستقبلات في التأكد من صلاحية النبات لوضع البيض أو وجود الرحيق.",
+        ),
+        SurpriseItem(
+            id = "fact_24",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "نمو الخيزران السريع",
+            content = "تُعد بعض أنواع نبات الخيزران من أسرع النباتات نمواً على وجه الأرض، إذ قد ينمو بعضها بما يصل إلى عشرات السنتيمترات في يوم واحد في الظروف المثالية.",
+        ),
+        SurpriseItem(
+            id = "fact_25",
+            category = SurpriseCategory.AMAZING_FACTS,
+            title = "ذاكرة الفيلة الجماعية",
+            content = "تتمتع الفيلة بذاكرة مكانية واجتماعية قوية تساعد الإناث القائدات في القطيع على تذكر مواقع مصادر المياه البعيدة خلال مواسم الجفاف.",
+        ),
+    )
+}

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">صندوق المفاجآت</string>
+    <string name="app_name_en">Surprise Box</string>
+    <string name="app_tagline">مفاجأتك اليومية في انتظارك</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_favorites_shortcut">الانتقال إلى المفضلة</string>
+    <string name="cd_app_logo">شعار صندوق المفاجآت</string>
+    <string name="cd_surprise_box_illustration">صندوق المفاجآت التوضيحي</string>
+    <string name="cd_empty_favorites_illustration">رسم توضيحي للمفضلة الفارغة</string>
+    <string name="cd_open_saved_surprise">فتح تفاصيل المفاجأة</string>
+    <string name="cd_dismiss_error">إغلاق التنبيه</string>
+
+    <!-- Home Screen -->
+    <string name="home_headline">افتح الصندوق واكتشف مفاجأتك</string>
+    <string name="home_subtitle">افتح الصندوق في أي وقت واكتشف محتوى عربياً ممتعاً دون الحاجة إلى إنترنت</string>
+    <string name="home_open_box_cta">افتح الصندوق</string>
+    <string name="home_opening_box_cta">جارٍ فتح الصندوق…</string>
+    <string name="home_revealing_box_cta">مفاجأتك تخرج الآن…</string>
+    <string name="home_available_count_badge">المفاجآت المتاحة: %1$d مفاجأة جاهزة للاكتشاف</string>
+    <string name="home_empty_catalog_error">لا توجد مفاجآت متاحة للعرض حالياً.</string>
+    <string name="surprise_empty_fallback">لم يتم اختيار مفاجأة بعد. افتح الصندوق من الرئيسية للبدء.</string>
+    <string name="surprise_back_home_cta">العودة إلى الرئيسية</string>
+
+    <!-- Surprise Screen -->
+    <string name="surprise_screen_title">مفاجأتك</string>
+    <string name="surprise_index_badge">مفاجأة %1$d من %2$d</string>
+    <string name="surprise_options_title">خيارات الإجابة</string>
+    <string name="surprise_show_solution">إظهار الحل</string>
+    <string name="surprise_hide_solution">إخفاء الحل</string>
+    <string name="surprise_answer_label">الإجابة</string>
+    <string name="surprise_explanation_label">توضيح مختصر</string>
+    <string name="surprise_save_favorite">حفظ في المفضلة</string>
+    <string name="surprise_saved_favorite">محفوظة في المفضلة</string>
+    <string name="surprise_share">مشاركة</string>
+    <string name="surprise_another">مفاجأة أخرى</string>
+    <string name="surprise_favorite_added_msg">تمت إضافة المفاجأة إلى المفضلة</string>
+    <string name="surprise_favorite_removed_msg">تمت إزالة المفاجأة من المفضلة</string>
+    <string name="surprise_share_chooser_title">مشاركة المفاجأة عبر</string>
+    <string name="surprise_share_signature">تمت المشاركة من تطبيق صندوق المفاجآت</string>
+    <string name="surprise_share_no_app_msg">لا يوجد تطبيق متاح للمشاركة على هذا الجهاز حالياً</string>
+
+    <!-- Favorites & History Screen -->
+    <string name="favorites_title">المفضلة والسجل</string>
+    <string name="favorites_tab_favorites">المفضلة</string>
+    <string name="favorites_tab_history">سجل المشاهدة</string>
+    <string name="favorites_empty_title">لا توجد مفاجآت محفوظة بعد</string>
+    <string name="favorites_empty_description">عند حفظ أي مفاجأة تعجبك، ستظهر هنا للوصول إليها بسرعة في أي وقت.</string>
+    <string name="favorites_empty_cta">استكشف مفاجأة الآن</string>
+    <string name="favorites_remove_cd">إزالة من المفضلة</string>
+    <string name="favorites_count_badge">عدد المحفوظات: %1$d</string>
+    <string name="history_count_badge">تمت مشاهدة: %1$d</string>
+    <string name="history_empty_title">سجل المشاهدة فارغ</string>
+    <string name="history_empty_description">كل مفاجأة تفتحها وتُعرض لك ستُحفظ هنا للرجوع إليها في أي وقت.</string>
+    <string name="history_clear_cta">مسح السجل</string>
+    <string name="history_clear_dialog_title">مسح سجل المشاهدة</string>
+    <string name="history_clear_dialog_message">هل تريد حذف جميع عناصر سجل المشاهدة؟ لن تتأثر المفاجآت الأساسية أو قائمة المفضلة.</string>
+    <string name="history_clear_confirm">تأكيد المسح</string>
+    <string name="history_clear_cancel">إلغاء</string>
+    <string name="history_cleared_msg">تم مسح سجل المشاهدة</string>
+    <string name="storage_loading_label">جارٍ التحميل من الذاكرة المحلية…</string>
+    <string name="storage_error_generic">تعذر الوصول إلى التخزين المحلي، يرجى المحاولة مرة أخرى.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance_section">المظهر</string>
+    <string name="settings_theme_label">وضع العرض</string>
+    <string name="settings_theme_system">تلقائي</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_experience_section">التجربة والتفاعل</string>
+    <string name="settings_sound_title">تشغيل الصوت</string>
+    <string name="settings_sound_subtitle">نغمة خفيفة عند فتح صندوق المفاجآت</string>
+    <string name="settings_vibration_title">تشغيل الاهتزاز</string>
+    <string name="settings_vibration_subtitle">استجابة لمسية لطيفة عند فتح الصندوق</string>
+    <string name="settings_reduce_motion_title">تقليل المؤثرات الحركية</string>
+    <string name="settings_reduce_motion_subtitle">إيقاف الحركة التلقائية والانتقالات الزائدة</string>
+    <string name="settings_about_section">معلومات التطبيق</string>
+    <string name="settings_app_name_row">اسم التطبيق</string>
+    <string name="settings_app_name_value">صندوق المفاجآت (Surprise Box)</string>
+    <string name="settings_version_row">الإصدار</string>
+    <string name="settings_version_value">1.0</string>
+    <string name="settings_package_row">معرف الحزمة</string>
+    <string name="settings_phase_note">يعمل التطبيق محلياً بالكامل دون إنترنت، مع حفظ المفضلة وسجل المشاهدة والإعدادات على جهازك.</string>
+</resources>
